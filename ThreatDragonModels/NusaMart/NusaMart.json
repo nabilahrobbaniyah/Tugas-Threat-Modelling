@@ -767,8 +767,8 @@
                 "text": "1.0 \nAkun \n& Sesi"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -865,8 +865,43 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "126a7fe6-0e2d-4768-bc23-18604239e83b",
+                  "title": "Pengambilalihan akun pelanggan/staf",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Penyerang menggunakan credential stuffing, phishing, atau pencurian token untuk mengambil alih akun pelanggan maupun staf",
+                  "mitigation": "Terapkan MFA seluruh staf, rate limiting login, proteksi cookie Secure/HttpOnly/SameSite, dan rotasi sesi setelah autentikasi",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1001,
+                  "score": "9"
+                },
+                {
+                  "id": "9774fab1-edba-4abe-944e-472036c3cce4",
+                  "title": "BOLA/IDOR lintas pelanggan",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Pelanggan dapat mencoba mengakses profil, alamat, atau riwayat pesanan milik pelanggan lain melalui manipulasi ID objek",
+                  "mitigation": "Terapkan pemeriksaan kepemilikan objek pada backend, RBAC, dan prinsip Default Deny",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1002,
+                  "score": "9"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -6600,6 +6635,6 @@
     ],
     "diagramTop": 2,
     "reviewer": "",
-    "threatTop": 1000
+    "threatTop": 1002
   }
 }
