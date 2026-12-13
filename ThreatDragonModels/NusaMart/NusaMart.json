@@ -1,21 +1,3380 @@
 {
   "version": "2.6.2",
-  "release_version": "",
-  "released_at": "",
   "summary": {
-    "title": "NusaMart",
-    "owner": "",
-    "description": "",
-    "id": 0
+    "title": "NusaMart | DFD Level 1 & Level 2 | STRIDE",
+    "owner": "Evaluasi Studi Kasus NusaMart",
+    "description": "Berdasarkan Dokumen 2 studi kasus fiktif NusaMart. Fakta kasus dipisahkan dari inferensi proses logis. Kondisi belum diverifikasi bukan temuan kerentanan. Level 2 mendekomposisi proses 3.0 Checkout dan Pembayaran. Model diagram-only: no threats.",
+    "id": "05f9c248-1dc9-4db4-a2d8-db0e1d5f065f"
   },
   "detail": {
-    "configuration": {
-      "renderMarkdown": true
-    },
     "contributors": [],
-    "diagrams": [],
-    "diagramTop": 0,
-    "reviewer": "",
-    "threatTop": 0
-  }
-}
+    "diagrams": [
+      {
+        "description": "",
+        "diagramType": "STRIDE",
+        "id": 0,
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "",
+        "title": "DFD Level 1 - Sistem NusaMart",
+        "version": "2.6.2",
+        "cells": [
+          {
+            "position": {
+              "x": 45,
+              "y": 130
+            },
+            "size": {
+              "width": 200,
+              "height": 74
+            },
+            "attrs": {
+              "text": {
+                "text": "Pengunjung / Pelanggan"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "cd63890e-64de-40d4-9412-6a17a8795152"
+                },
+                {
+                  "group": "right",
+                  "id": "36dc591e-c38c-46a0-b6db-ef69f9875032"
+                },
+                {
+                  "group": "bottom",
+                  "id": "daa724a5-5e9d-4c4f-a487-ad71074d9442"
+                },
+                {
+                  "group": "left",
+                  "id": "ea2fb923-174c-46de-88b3-5e23b7710cec"
+                }
+              ]
+            },
+            "id": "f183783b-f3d1-532d-9922-09e430466aaf",
+            "data": {
+              "name": "Pengunjung / Pelanggan",
+              "description": "Pengunjung melihat katalog; pelanggan dapat login, mengelola akun, alamat dan order.",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 45,
+              "y": 365
+            },
+            "size": {
+              "width": 200,
+              "height": 74
+            },
+            "attrs": {
+              "text": {
+                "text": "Staf Operasional"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "38ccf870-3cde-4cab-a1b0-a18b5d4b97eb"
+                },
+                {
+                  "group": "right",
+                  "id": "c5a46173-2620-4ab0-855c-228f1a683832"
+                },
+                {
+                  "group": "bottom",
+                  "id": "e9fa68ba-ce87-47e0-9b67-38f90d229af6"
+                },
+                {
+                  "group": "left",
+                  "id": "d49ec194-cac4-4d4a-92c9-5b7e2c882634"
+                }
+              ]
+            },
+            "id": "8fc500f7-63c5-5857-83dd-7dcc23fcfad4",
+            "data": {
+              "name": "Staf Operasional",
+              "description": "Staf: password tanpa MFA diketahui (SEC-04).",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 45,
+              "y": 570
+            },
+            "size": {
+              "width": 200,
+              "height": 74
+            },
+            "attrs": {
+              "text": {
+                "text": "Administrator"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "2e2726b3-9c33-41a7-b4ec-921110c0fc72"
+                },
+                {
+                  "group": "right",
+                  "id": "9fb7ac9d-8bed-4ae7-b0af-248a6b0d2691"
+                },
+                {
+                  "group": "bottom",
+                  "id": "2868e973-bc12-45af-bd45-76efd0ab562d"
+                },
+                {
+                  "group": "left",
+                  "id": "a68ddf9f-226e-4807-81c0-d5569da8267c"
+                }
+              ]
+            },
+            "id": "42115e49-1b75-59b1-b8d8-8ed1b0e5a2c2",
+            "data": {
+              "name": "Administrator",
+              "description": "Admin: password + OTP diketahui (SEC-03).",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 315,
+              "y": 245
+            },
+            "size": {
+              "width": 190,
+              "height": 72
+            },
+            "attrs": {
+              "text": {
+                "text": "Customer \nWeb App"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "72d6d23d-b72f-4777-8d6a-dc6a0b5fd2d5"
+                },
+                {
+                  "group": "right",
+                  "id": "14f85eb4-6343-482a-9a55-90a97ae36ccc"
+                },
+                {
+                  "group": "bottom",
+                  "id": "0138ee5d-9035-48f9-8f3a-59b6c936e7be"
+                },
+                {
+                  "group": "left",
+                  "id": "3f3dd2d4-2192-4822-9dbe-c14f59ce2e2a"
+                }
+              ]
+            },
+            "id": "3c0bc9f1-6cf4-51f1-ae57-09c82fb5d021",
+            "data": {
+              "name": "Customer \nWeb App",
+              "description": "Frontend JS dalam browser pelanggan, bukan backend terpisah.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isWebApplication": true
+            }
+          },
+          {
+            "position": {
+              "x": 315,
+              "y": 465
+            },
+            "size": {
+              "width": 190,
+              "height": 72
+            },
+            "attrs": {
+              "text": {
+                "text": "Admin Web \nDashboard"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "3b4b3010-c8f6-4809-8ccc-180e539b9d61"
+                },
+                {
+                  "group": "right",
+                  "id": "105b06ef-4721-4b05-af4e-c45e226f7321"
+                },
+                {
+                  "group": "bottom",
+                  "id": "ec1fc691-9b91-45f7-8f5b-18553bfb82dc"
+                },
+                {
+                  "group": "left",
+                  "id": "54f82969-4286-49ad-8c4d-2ecd39184c02"
+                }
+              ]
+            },
+            "id": "4ed9081b-b0be-50ff-8246-c5b84edfb732",
+            "data": {
+              "name": "Admin Web \nDashboard",
+              "description": "Frontend JS di browser staf dan administrator.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isWebApplication": true
+            }
+          },
+          {
+            "position": {
+              "x": 610,
+              "y": 305
+            },
+            "size": {
+              "width": 195,
+              "height": 88
+            },
+            "attrs": {
+              "text": {
+                "text": "Nginx \nReverse \nProxy"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "953054e8-751a-4174-8d92-23364036baba"
+                },
+                {
+                  "group": "right",
+                  "id": "d04bc4d4-be1b-4e41-8891-2a15ba6d8fcb"
+                },
+                {
+                  "group": "bottom",
+                  "id": "59778650-6f88-4a66-94a4-e69d98d836f2"
+                },
+                {
+                  "group": "left",
+                  "id": "f6fc609d-bcaa-4c6d-af1e-6206eec3c958"
+                }
+              ]
+            },
+            "id": "35d3baff-e996-58e6-b5cf-83791d0e9dae",
+            "data": {
+              "name": "Nginx \nReverse \nProxy",
+              "description": "Terminasi HTTPS publik dan routing API serta webhook.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 925,
+              "y": 135
+            },
+            "size": {
+              "width": 205,
+              "height": 78
+            },
+            "attrs": {
+              "text": {
+                "text": "1.0 \nAkun \n& Sesi"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "44bf3c67-a2f3-4204-a4c8-23cb1f268e69"
+                },
+                {
+                  "group": "right",
+                  "id": "0b452c96-bc9c-46e5-be19-0f2e40789ad7"
+                },
+                {
+                  "group": "bottom",
+                  "id": "3383ac49-0e3f-434a-99bf-293f66c9b1eb"
+                },
+                {
+                  "group": "left",
+                  "id": "0b7daf2c-62e9-4de7-bd07-da98384be2d0"
+                }
+              ]
+            },
+            "id": "f5728f38-d671-5a2e-bc13-1cb25d30dc8f",
+            "data": {
+              "name": "1.0 \nAkun \n& Sesi",
+              "description": "Login, registrasi, profil dan order milik pengguna. Proses logis di Backend REST API.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 940,
+              "y": 270
+            },
+            "size": {
+              "width": 205,
+              "height": 78
+            },
+            "attrs": {
+              "text": {
+                "text": "2.0 \nKatalog \n& Admin"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "dd3c67ee-e79a-4d58-a396-348f8b3df678"
+                },
+                {
+                  "group": "right",
+                  "id": "a645191f-6bfa-41a2-8529-1d02d3f3aa2c"
+                },
+                {
+                  "group": "bottom",
+                  "id": "6c5d7eaa-f3c4-4c2c-a941-777569875224"
+                },
+                {
+                  "group": "left",
+                  "id": "ebe91f7d-320c-47af-9863-bc20ede0aab0"
+                }
+              ]
+            },
+            "id": "1cd1e83d-9aa8-56cc-acd5-cba561c82063",
+            "data": {
+              "name": "2.0 \nKatalog \n& Admin",
+              "description": "Katalog publik; pengubahan produk, harga dan stok dengan role. Proses logis.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 925,
+              "y": 600
+            },
+            "size": {
+              "width": 235,
+              "height": 84
+            },
+            "attrs": {
+              "text": {
+                "text": "3.0 \nCheckout & \nPembayaran"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "b6214314-9e1c-4413-a854-d391c685ed6a"
+                },
+                {
+                  "group": "right",
+                  "id": "6e032920-d844-41cd-8c14-9be5908e254d"
+                },
+                {
+                  "group": "bottom",
+                  "id": "5899c439-adb2-459f-9fed-aca918c29fc5"
+                },
+                {
+                  "group": "left",
+                  "id": "15cc062e-b8bc-44b0-8aa6-8d0031fa7fa3"
+                }
+              ]
+            },
+            "id": "f455c0ec-1893-5a3a-9245-721c41dd1527",
+            "data": {
+              "name": "3.0 \nCheckout & \nPembayaran",
+              "description": "Proses logis; didekomposisi pada DFD Level 2.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 940,
+              "y": 833
+            },
+            "size": {
+              "width": 235,
+              "height": 84
+            },
+            "attrs": {
+              "text": {
+                "text": "4.0 \nPemrosesan \nPengiriman"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "20537f04-ea53-40ce-9668-eaa6aac3d748"
+                },
+                {
+                  "group": "right",
+                  "id": "3569908d-003b-415c-b80d-3172c89f2218"
+                },
+                {
+                  "group": "bottom",
+                  "id": "f188379c-ba69-419f-a389-66d31abcedb1"
+                },
+                {
+                  "group": "left",
+                  "id": "641d3fa7-b167-45d8-94ee-6fa269b70219"
+                }
+              ]
+            },
+            "id": "1547ea32-383c-5ca2-9e07-041607cd6bf9",
+            "data": {
+              "name": "4.0 \nPemrosesan \nPengiriman",
+              "description": "Status order dibayar, instruksi pengiriman dan resi. Proses logis.",
+              "type": "tm.Process",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false
+            }
+          },
+          {
+            "position": {
+              "x": 1310,
+              "y": 170
+            },
+            "size": {
+              "width": 195,
+              "height": 85
+            },
+            "attrs": {
+              "text": {
+                "text": "D1 PostgreSQL Privat"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "90c97d7b-fff7-42fc-98fa-4b5ce999b75c"
+                },
+                {
+                  "group": "right",
+                  "id": "e626f918-b799-4883-945e-2f1266979702"
+                },
+                {
+                  "group": "bottom",
+                  "id": "a5af9c70-930d-4978-ac98-e8652c036d5e"
+                },
+                {
+                  "group": "left",
+                  "id": "efaf3baa-f53a-4758-919e-0c9fc9af5808"
+                }
+              ]
+            },
+            "id": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71",
+            "data": {
+              "name": "D1 PostgreSQL Privat",
+              "description": "Akun, salted password hash, produk, harga, stok, order, pembayaran, alamat, status pengiriman.",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": true,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesInventory": true
+            }
+          },
+          {
+            "position": {
+              "x": 1310,
+              "y": 405
+            },
+            "size": {
+              "width": 195,
+              "height": 85
+            },
+            "attrs": {
+              "text": {
+                "text": "D2 Cloud Object Storage"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "e1299296-e069-448a-972c-fcebe0ad94d9"
+                },
+                {
+                  "group": "right",
+                  "id": "a6b5e0d2-f54f-41a6-aaca-aed045d9f058"
+                },
+                {
+                  "group": "bottom",
+                  "id": "d24e22ad-baba-4b86-89ad-baeb845068bb"
+                },
+                {
+                  "group": "left",
+                  "id": "6f3db76e-6ece-4550-a39e-07b353d29e47"
+                }
+              ]
+            },
+            "id": "b129ad7b-4517-5ea0-80f4-7a350b183400",
+            "data": {
+              "name": "D2 Cloud Object Storage",
+              "description": "Media dan gambar produk. Akses object storage belum diverifikasi.",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            }
+          },
+          {
+            "position": {
+              "x": 1620,
+              "y": 595
+            },
+            "size": {
+              "width": 220,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Payment Gateway (Eksternal)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "48ead041-e853-404b-9563-a9b1c0283053"
+                },
+                {
+                  "group": "right",
+                  "id": "6382d387-19a4-4f6b-8922-abef87d4d93b"
+                },
+                {
+                  "group": "bottom",
+                  "id": "0ebca0bc-d59e-48ae-86db-93b66491c5da"
+                },
+                {
+                  "group": "left",
+                  "id": "69d0bf3a-3a2a-4e22-8dd2-3c45c574f4cc"
+                }
+              ]
+            },
+            "id": "f5fbe0ed-9237-5094-bd9f-4d5c191780f2",
+            "data": {
+              "name": "Payment Gateway (Eksternal)",
+              "description": "Menerima referensi order+nominal, mengirim instruksi bayar dan webhook status.",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 1620,
+              "y": 835
+            },
+            "size": {
+              "width": 220,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Shipping Provider API"
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "589129bc-db5f-4f99-be3d-3ce835b6eef1"
+                },
+                {
+                  "group": "right",
+                  "id": "282c07f4-68fd-4f2d-8a55-2be4ee205515"
+                },
+                {
+                  "group": "bottom",
+                  "id": "b64dd6d2-8425-457c-9765-40f8df428980"
+                },
+                {
+                  "group": "left",
+                  "id": "169598fd-ef69-46e9-90ab-48656af7fd58"
+                }
+              ]
+            },
+            "id": "a43ef4cf-956d-52f4-8cc6-70649326dfb7",
+            "data": {
+              "name": "Shipping Provider API",
+              "description": "Integrasi eksternal dengan data penerima dan nomor resi.",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "position": {
+              "x": 1620,
+              "y": 1000
+            },
+            "size": {
+              "width": 220,
+              "height": 75
+            },
+            "attrs": {
+              "text": {
+                "text": "Email Transaksional"
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "30444a7b-7007-4bb9-b3b3-d4d4dfa65926"
+                },
+                {
+                  "group": "right",
+                  "id": "6ae903f9-b815-49c3-b155-c09687128123"
+                },
+                {
+                  "group": "bottom",
+                  "id": "802660bd-4172-4d69-ada5-7e8f5f29a8ea"
+                },
+                {
+                  "group": "left",
+                  "id": "cb4b66db-c1f7-4cef-a297-885f60efd850"
+                }
+              ]
+            },
+            "id": "57ec0cd2-058c-598d-bc33-b86d264750f8",
+            "data": {
+              "name": "Email Transaksional",
+              "description": "Provider eksternal notifikasi transaksi.",
+              "type": "tm.Actor",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "providesAuthentication": false
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Akses browser",
+              "description": "Akses katalog, login, checkout, status order",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Akses browser"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "4bd681b4-1662-49dc-8950-432e0e0e871a",
+            "source": {
+              "cell": "f183783b-f3d1-532d-9922-09e430466aaf"
+            },
+            "target": {
+              "cell": "3c0bc9f1-6cf4-51f1-ae57-09c82fb5d021"
+            },
+            "vertices": [
+              {
+                "x": 260,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-01 HTTPS / sesi",
+              "description": "Login / API request melalui Nginx",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-01 HTTPS / sesi"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "b097ffe5-07d7-4517-b485-8f8b2c3abbe9",
+            "source": {
+              "cell": "3c0bc9f1-6cf4-51f1-ae57-09c82fb5d021"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "vertices": [
+              {
+                "x": 530,
+                "y": 320
+              },
+              {
+                "x": 620,
+                "y": 320
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Login / profil",
+              "description": "Rute autentikasi, registrasi dan profil",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Login / profil"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "f2f27f88-1c65-4f41-aa68-e992603d5a73",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "f5728f38-d671-5a2e-bc13-1cb25d30dc8f"
+            },
+            "vertices": [
+              {
+                "x": 880,
+                "y": 220
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-02 query akun",
+              "description": "Validasi akun dan baca profil",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-02 query akun"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "7f96aded-ac77-43a1-bb85-b06dd812d83a",
+            "source": {
+              "cell": "f5728f38-d671-5a2e-bc13-1cb25d30dc8f"
+            },
+            "target": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "vertices": [
+              {
+                "x": 1170,
+                "y": 212.5
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-02 data akun",
+              "description": "Hash, profil dan order terkait",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-02 data akun"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "707523e7-484d-498f-9c22-5710c8df322b",
+            "source": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "target": {
+              "cell": "f5728f38-d671-5a2e-bc13-1cb25d30dc8f"
+            },
+            "vertices": [
+              {
+                "x": 1180,
+                "y": 150
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Sesi / profil",
+              "description": "Response API",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Sesi / profil"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "8d77aaa8-f3a1-47e6-afd0-e561e6df39e2",
+            "source": {
+              "cell": "f5728f38-d671-5a2e-bc13-1cb25d30dc8f"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "vertices": [
+              {
+                "x": 810,
+                "y": 200
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS response",
+              "description": "Session/response aplikasi",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS response"
+            ],
+            "id": "1804c8d8-42a4-4498-82fb-1b3ad0e561d7",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "3c0bc9f1-6cf4-51f1-ae57-09c82fb5d021"
+            },
+            "vertices": [
+              {
+                "x": 570,
+                "y": 260
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Tampilan",
+              "description": "Data profil dan sesi browser",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Tampilan"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "00fbf1f4-96f6-4e89-8f60-a5daed14d00b",
+            "source": {
+              "cell": "3c0bc9f1-6cf4-51f1-ae57-09c82fb5d021"
+            },
+            "target": {
+              "cell": "f183783b-f3d1-532d-9922-09e430466aaf"
+            },
+            "vertices": [
+              {
+                "x": 380,
+                "y": 230
+              },
+              {
+                "x": 350,
+                "y": 190
+              },
+              {
+                "x": 310,
+                "y": 167
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Operasional",
+              "description": "Dashboard staf",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Operasional"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "5e3b8ed8-4767-4f93-a225-d68a968cf098",
+            "source": {
+              "cell": "8fc500f7-63c5-5857-83dd-7dcc23fcfad4"
+            },
+            "target": {
+              "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
+            },
+            "vertices": [
+              {
+                "x": 320,
+                "y": 480
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Administrasi",
+              "description": "Dashboard administrator",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Administrasi"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "2ac66f94-9b49-4522-854c-63c27075420f",
+            "source": {
+              "cell": "42115e49-1b75-59b1-b8d8-8ed1b0e5a2c2"
+            },
+            "target": {
+              "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-09 HTTPS aksi",
+              "description": "Manajemen produk, order dan akun",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-09 HTTPS aksi"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "9a23ac1e-6120-4cd9-a35c-b2512d42d8e7",
+            "source": {
+              "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-09 katalog / admin",
+              "description": "Permintaan CRUD berbasis role",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-09 katalog / admin"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "ad71d4cd-f903-4559-b114-16c8157d5662",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "vertices": [
+              {
+                "x": 900,
+                "y": 349
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-04/F-09 update",
+              "description": "Katalog, harga, stok, audit konteks",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-04/F-09 update"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "123bcc96-fa5c-4e0a-8e7b-c8199b8b8b95",
+            "source": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "target": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Produk / stok",
+              "description": "Katalog dan status",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Produk / stok"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "a84b640a-a91f-4d92-bb18-eaada3556815",
+            "source": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "target": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "vertices": [
+              {
+                "x": 1210,
+                "y": 309
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Baca katalog",
+              "description": "Permintaan publik",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Baca katalog"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "04d7fd13-8e3d-4a90-ba8f-5fcfd03072de",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "vertices": [
+              {
+                "x": 900,
+                "y": 309
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Katalog / stok",
+              "description": "Response katalog",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Katalog / stok"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "045f935c-9718-41b0-afef-5e4d0518e5f8",
+            "source": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "vertices": [
+              {
+                "x": 910,
+                "y": 270
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-10 unggah/baca",
+              "description": "Unggah dan akses media",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-10 unggah/baca"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "bcd61c65-4b67-48cb-860b-fdcd8d0f9857",
+            "source": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "target": {
+              "cell": "b129ad7b-4517-5ea0-80f4-7a350b183400"
+            },
+            "vertices": [
+              {
+                "x": 1210,
+                "y": 350
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-10 media",
+              "description": "Hasil pembacaan objek",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-10 media"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "d028780c-eac6-4253-846d-c6700b48cc09",
+            "source": {
+              "cell": "b129ad7b-4517-5ea0-80f4-7a350b183400"
+            },
+            "target": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063"
+            },
+            "vertices": [
+              {
+                "x": 1140,
+                "y": 360
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-03 checkout",
+              "description": "Keranjang, jumlah, alamat, sesi",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-03 checkout"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "01854464-6ce4-4d62-afb6-433579180ac2",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "vertices": [
+              {
+                "x": 890,
+                "y": 480
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-04 baca/tulis",
+              "description": "Harga/stok, order Pending Payment",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-04 baca/tulis"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "e489bde1-4c92-4dc9-95d1-c15950f30c00",
+            "source": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "target": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "vertices": [
+              {
+                "x": 1190,
+                "y": 470
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-04 data order",
+              "description": "Harga/stok/referensi/status",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-04 data order"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "28a69f87-f979-4385-908d-c6f96cdc840c",
+            "source": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "target": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "vertices": [
+              {
+                "x": 1100,
+                "y": 480
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-05 order + nominal",
+              "description": "Buat transaksi payment VA/QRIS",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-05 order + nominal"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "5d04d991-9942-4e4b-b26c-5748adf3a448",
+            "source": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "target": {
+              "cell": "f5fbe0ed-9237-5094-bd9f-4d5c191780f2"
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Instruksi bayar",
+              "description": "Referensi dan instruksi pembayaran",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Instruksi bayar"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "8214787f-8c83-48d4-a756-90c0beacfda8",
+            "source": {
+              "cell": "f5fbe0ed-9237-5094-bd9f-4d5c191780f2"
+            },
+            "target": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "vertices": [
+              {
+                "x": 1360,
+                "y": 680
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-06 HTTPS webhook",
+              "description": "Notifikasi status dari luar",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-06 HTTPS webhook"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "352c68ca-9a92-4eca-a3d4-60697517582b",
+            "source": {
+              "cell": "f5fbe0ed-9237-5094-bd9f-4d5c191780f2"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-06 status / referensi",
+              "description": "Webhook diteruskan ke backend",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "F-06 status / referensi"
+            ],
+            "id": "e76d5948-4405-4dcf-8a89-f123531ff329",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "vertices": [
+              {
+                "x": 860,
+                "y": 530
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Konfirmasi / instruksi",
+              "description": "Response ke browser / gateway",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Konfirmasi / instruksi"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "5a148eb8-2086-4cc8-8096-968a79a94914",
+            "source": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "vertices": [
+              {
+                "x": 910,
+                "y": 440
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Perintah pengiriman",
+              "description": "Staf memproses order dibayar",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Perintah pengiriman"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "0ebe0dc0-41d3-4c0d-b041-825f362eda5e",
+            "source": {
+              "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Proses order",
+              "description": "Permintaan operasi pengiriman",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Proses order"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "504e76de-d670-4d43-9077-3c83bf7e47d3",
+            "source": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            },
+            "target": {
+              "cell": "1547ea32-383c-5ca2-9e07-041607cd6bf9"
+            }
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Baca/tulis status",
+              "description": "Order dibayar, resi, status",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Baca/tulis status"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "84a29f10-90d8-4342-bb56-3d8368d620aa",
+            "source": {
+              "cell": "1547ea32-383c-5ca2-9e07-041607cd6bf9"
+            },
+            "target": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "vertices": [
+              {
+                "x": 1170,
+                "y": 610
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Order/status",
+              "description": "Detail order dan resi",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Order/status"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "45949a1c-a3b7-4c80-9bc1-131bec8ad461",
+            "source": {
+              "cell": "7e25ae0c-53e0-5e95-9ea1-cf11eb248b71"
+            },
+            "target": {
+              "cell": "1547ea32-383c-5ca2-9e07-041607cd6bf9"
+            },
+            "vertices": [
+              {
+                "x": 1290,
+                "y": 660
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-07 penerima/alamat",
+              "description": "Permintaan pengiriman",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-07 penerima/alamat"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "8bfbc582-83de-4408-a0d0-53c3d6fd0ce1",
+            "source": {
+              "cell": "1547ea32-383c-5ca2-9e07-041607cd6bf9"
+            },
+            "target": {
+              "cell": "a43ef4cf-956d-52f4-8cc6-70649326dfb7"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-08 resi/status",
+              "description": "Nomor resi dan status",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-08 resi/status"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "b9413268-4261-4bb2-a85e-00f0b7a27d80",
+            "source": {
+              "cell": "a43ef4cf-956d-52f4-8cc6-70649326dfb7"
+            },
+            "target": {
+              "cell": "1547ea32-383c-5ca2-9e07-041607cd6bf9"
+            },
+            "vertices": [
+              {
+                "x": 1390,
+                "y": 920
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-11 notifikasi",
+              "description": "Notifikasi order/pengiriman",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-11 notifikasi"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "0b1245e4-5532-4b55-afc2-6cd20421df6e",
+            "source": {
+              "cell": "1547ea32-383c-5ca2-9e07-041607cd6bf9"
+            },
+            "target": {
+              "cell": "57ec0cd2-058c-598d-bc33-b86d264750f8"
+            },
+            "vertices": [
+              {
+                "x": 1370,
+                "y": 1000
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-11 notifikasi order",
+              "description": "Notifikasi transaksi melalui provider",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-11 notifikasi order"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "212016e6-c2c0-4198-a649-03f8bc901d22",
+            "source": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "target": {
+              "cell": "57ec0cd2-058c-598d-bc33-b86d264750f8"
+            }
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "",
+              "description": "Trust boundary: TB1 | Browser/Public Internet ke Application Zone",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Trust Boundary"
+                  }
+                }
+              }
+            ],
+            "id": "9fa18e63-d2b7-446b-9e1e-d97666b99cc7",
+            "source": {
+              "x": 560,
+              "y": 60
+            },
+            "target": {
+              "x": 560,
+              "y": 1090
+            },
+            "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "",
+              "description": "Trust boundary: TB2 | Application ke Private Data Zone",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Trust Boundary"
+                  }
+                }
+              }
+            ],
+            "id": "f7e14955-d679-43f6-8cdf-5c10351474ad",
+            "source": {
+              "x": 1230,
+              "y": 60
+            },
+            "target": {
+              "x": 1230,
+              "y": 1090
+            },
+            "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "",
+              "description": "Trust boundary: TB3 | Infrastruktur NusaMart ke layanan eksternal",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Trust Boundary"
+                  }
+                }
+              }
+            ],
+            "id": "e72facd3-b4b2-48e5-a670-7afa6355d45f",
+            "source": {
+              "x": 1550,
+              "y": 60
+            },
+            "target": {
+              "x": 1550,
+              "y": 1090
+            },
+            "vertices": []
+          }
+        ]
+      },
+      {
