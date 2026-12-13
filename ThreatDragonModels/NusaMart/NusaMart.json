@@ -3979,13 +3979,6 @@
                 "denialOfService": 0,
                 "elevationOfPrivilege": 0
               }
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -4346,8 +4339,8 @@
                 "text": "3.5 \nTerima & \nVerifikasi \nWebhook"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4444,8 +4437,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "e9658654-dde6-4a15-a609-95f091fcfc1c",
+                  "title": "Pemalsuan webhook pembayaran",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Penyerang mengirim webhook palsu dengan status Paid sehingga pesanan dianggap sudah dibayar",
+                  "mitigation": "Validasi signature/HMAC webhook, timestamp, referensi order, nominal, dan identitas transaksi",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1006,
+                  "score": "9"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -4462,8 +4477,8 @@
                 "text": "3.6 \nPerbarui \nStatus & \nRekonsiliasi"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4560,8 +4575,43 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "f5812373-cbec-4196-9d28-f380fc519388",
+                  "title": "Replay/duplikasi webhook",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Webhook lama dikirim ulang atau diproses berulang sehingga status pembayaran dan pesanan menjadi tidak konsisten",
+                  "mitigation": "Terapkan idempotency key, unique event ID, validasi transisi status, transaksi atomik, dan rekonsiliasi pembayaran",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1007,
+                  "score": "9"
+                },
+                {
+                  "id": "bcea35e8-61ec-496e-98c2-9722d55b39d8",
+                  "title": "Sengketa pembayaran tanpa jejak audit",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Tidak tersedianya jejak audit lengkap menyebabkan kesulitan membuktikan proses checkout, notifikasi, dan perubahan status pembayaran",
+                  "mitigation": "Terapkan correlation ID, audit log end-to-end, pencatatan event, dan review log secara berkala",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1008,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -6708,6 +6758,6 @@
     ],
     "diagramTop": 2,
     "reviewer": "",
-    "threatTop": 1005
+    "threatTop": 1008
   }
 }
