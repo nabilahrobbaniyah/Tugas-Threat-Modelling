@@ -727,8 +727,8 @@
                   "status": "Open",
                   "severity": "Medium",
                   "type": "Denial of service",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "description": "Request berulang atau payload berukuran besar dapat membebani API dan mengganggu pemrosesan transaksi",
+                  "mitigation": "Terapkan rate limiting, pembatasan ukuran payload, timeout, validasi input, dan monitoring beban API",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 1,
@@ -741,7 +741,7 @@
                 "tampering": 0,
                 "repudiation": 0,
                 "informationDisclosure": 0,
-                "denialOfService": 1,
+                "denialOfService": 2,
                 "elevationOfPrivilege": 0
               }
             },
