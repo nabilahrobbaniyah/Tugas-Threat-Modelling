@@ -744,13 +744,6 @@
                 "denialOfService": 2,
                 "elevationOfPrivilege": 0
               }
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
@@ -1390,11 +1383,13 @@
                 "text": "D2 Cloud Object Storage"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1491,12 +1486,39 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
+              "threats": [
+                {
+                  "id": "9998a0ac-6492-4736-9d6f-336d0c92539d",
+                  "title": "Kebocoran secret integrasi/object storage",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "API key, webhook secret, atau media penyimpanan dapat terekspos akibat pengelolaan secret dan konfigurasi akses yang lemah",
+                  "mitigation": "Gunakan secret manager, rotasi API key, pembatasan akses storage, signed URL, dan audit konfigurasi",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1003,
+                  "score": "6"
+                }
+              ],
+              "hasOpenThreats": true,
               "isALog": false,
               "storesCredentials": false,
               "isEncrypted": false,
-              "isSigned": false
+              "isSigned": false,
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -6635,6 +6657,6 @@
     ],
     "diagramTop": 2,
     "reviewer": "",
-    "threatTop": 1002
+    "threatTop": 1003
   }
 }
