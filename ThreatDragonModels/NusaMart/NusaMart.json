@@ -3719,8 +3719,8 @@
                 "text": "3.1 \nValidasi Sesi \n& Checkout"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3817,8 +3817,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "b34bef88-41d3-4b86-b8c9-4483a7a79190",
+                  "title": "Kehabisan sumber daya checkout",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "Lonjakan trafik atau request otomatis menyebabkan CPU, worker, dan koneksi database habis sehingga checkout terganggu",
+                  "mitigation": "Terapkan rate limiting, database connection pool, query timeout, caching, load testing, dan monitoring kapasitas",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1004,
+                  "score": "9"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -3835,8 +3857,8 @@
                 "text": "3.2 \nHarga, Stok \n& Total"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -3933,8 +3955,37 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "4239be7d-f1f5-4bbf-b384-9952c767dfcb",
+                  "title": "Manipulasi harga/kuantitas checkout",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Penyerang memanipulasi harga, jumlah barang, diskon, atau parameter checkout untuk mengubah nilai transaksi",
+                  "mitigation": "Validasi seluruh harga dan kuantitas di backend, gunakan transaksi database, dan terapkan kontrol stok secara atomik",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1005,
+                  "score": "9"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
             }
           },
           {
@@ -6657,6 +6708,6 @@
     ],
     "diagramTop": 2,
     "reviewer": "",
-    "threatTop": 1003
+    "threatTop": 1005
   }
 }
