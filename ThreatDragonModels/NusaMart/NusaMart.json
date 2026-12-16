@@ -4,7 +4,7 @@
   "released_at": "2026-12-13",
   "summary": {
     "title": "NusaMart",
-    "owner": "NABILAH ROBBANIYAH",
+    "owner": "NABILAH ROBBANIYAH, KHOLIFA AYU LESTARI",
     "description": "Evaluasi Studi Kasus NusaMart, sistem e-commerce berbasis web yang memungkinkan pengunjung melihat katalog produk dan pelanggan melakukan registrasi, login, mengelola akun serta alamat, dan melakukan pemesanan. Sistem menyediakan proses checkout dan pembayaran melalui layanan pembayaran eksternal, serta pemrosesan pengiriman. Staf operasional mengelola katalog, harga, stok, dan pesanan sesuai kewenangannya. Data akun, produk, stok, transaksi, dan pengiriman disimpan dalam basis data PostgreSQL privat, sedangkan media produk disimpan pada Cloud Object Storage",
     "id": 0
   },
@@ -12,7 +12,14 @@
     "configuration": {
       "renderMarkdown": true
     },
-    "contributors": [],
+    "contributors": [
+      {
+        "name": "NABILAH ROBBANIYAH"
+      },
+      {
+        "name": "KHOLIFA AYU LESTARI"
+      }
+    ],
     "diagrams": [
       {
         "description": "",
